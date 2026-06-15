@@ -1,0 +1,111 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="5JeZLvMWRz38pgsZo-tx">
+    <mxGraphModel dx="2528" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-11" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QkbscdP7Pvi1zI-LXojw-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-12" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QkbscdP7Pvi1zI-LXojw-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-13" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Lovable Clone : This web app is a clone of an ai web app called lovable, whose main focus is to let users build websites and personal portfolios without zero(0) coding knowledge, with just one prompt. With this app we will try to achieve same goal with some additional features." vertex="1">
+          <mxGeometry height="70" width="500" x="-200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-7" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="FRONTEND" vertex="1">
+          <mxGeometry height="50" width="120" x="-430" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-7" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3BAgoMq7wkzQ04hacLoM-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Screen-1 &lt;br&gt;A landing page with login button at top right corner.&amp;nbsp;" vertex="1">
+          <mxGeometry height="65" width="130" x="-500" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Screen -2&lt;br&gt;User enters the app and sees the Dashboard (displays project history &amp; &#39;Create New Project&#39; CTA)" vertex="1">
+          <mxGeometry height="70" width="240" x="-560" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-17" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="A Login page window" vertex="1">
+          <mxGeometry height="30" width="170" x="-520" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-30" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Screen-3&lt;br&gt;Prompt &amp; Creation page (input field for description, style settings, and generation trigger)" vertex="1">
+          <mxGeometry height="70" width="250" x="-560" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-19" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Screen-4&lt;br&gt;Generation Progress page (real-time build logs, progress bar, loading skeletons)" vertex="1">
+          <mxGeometry height="60" width="250" x="-580" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-21" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Screen-5&lt;br&gt;Interactive Builder Workspace (split view with live iframe preview &amp; AI chat instructions sidebar)" vertex="1">
+          <mxGeometry height="60" width="270" x="-590" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-23" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-24" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-20" value="Iterative update prompt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Publish&lt;br&gt;(Deploy to live URL)" vertex="1">
+          <mxGeometry height="50" width="145" x="-735" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-26" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Export&lt;br&gt;(Download code package)" vertex="1">
+          <mxGeometry height="70" width="170" x="-400" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="3BAgoMq7wkzQ04hacLoM-28" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="3BAgoMq7wkzQ04hacLoM-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-5" edge="1" parent="1" source="3BAgoMq7wkzQ04hacLoM-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="3BAgoMq7wkzQ04hacLoM-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Backend" vertex="1">
+          <mxGeometry height="55" width="120" x="-10" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-15" edge="1" parent="1" source="QkbscdP7Pvi1zI-LXojw-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="QkbscdP7Pvi1zI-LXojw-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Database" vertex="1">
+          <mxGeometry height="80" width="120" x="440" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-22" edge="1" parent="1" source="QkbscdP7Pvi1zI-LXojw-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QkbscdP7Pvi1zI-LXojw-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="PostgresSQL" vertex="1">
+          <mxGeometry height="45" width="120" x="380" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-23" edge="1" parent="1" source="QkbscdP7Pvi1zI-LXojw-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="QkbscdP7Pvi1zI-LXojw-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Firestore" vertex="1">
+          <mxGeometry height="45" width="120" x="570" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-18" edge="1" parent="1" source="QkbscdP7Pvi1zI-LXojw-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.609;entryY=0.057;entryDx=0;entryDy=0;entryPerimeter=0;" target="QkbscdP7Pvi1zI-LXojw-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="For apps Database" vertex="1">
+          <mxGeometry height="80" width="120" x="380" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="QkbscdP7Pvi1zI-LXojw-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="For user Created websites Data to be stored." vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="385" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
